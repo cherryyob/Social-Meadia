@@ -1,0 +1,21 @@
+.app-container{
+  display: flex;
+}
+.containt{
+  width: 100%;
+
+}
+.sidebar{
+  min-height: 800px;
+}
+
+.card{
+  margin: 20px 10px
+}
+.tags{
+  margin:0px 3px;
+}
+.form{
+  width: 80%;
+  margin: 5% 10% 5% 10%;
+}
