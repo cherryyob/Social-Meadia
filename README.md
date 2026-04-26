@@ -1,16 +1,32 @@
-# React + Vite
+# 📱 Social Media App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)](https://reactrouter.com/)
 
-Currently, two official plugins are available:
+A high-performance, responsive social media platform built for speed and seamless user interaction.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📺 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![App Demo](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueXZueXZueXZueXZueXZueXZueXZueXZueXZueXZueXZueZ3BpZCI9&ep=v1_gifs_search&rid=giphy.gif&ct=g)
+> *Note: Replace the link above with a GIF of your actual app! You can use tools like ScreenToGif or GIPHY to create one.*
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Key Features
+
+* **⚡ Lightning Fast:** Built with Vite for nearly instant load times and Hot Module Replacement (HMR).
+* **📱 Fully Responsive:** Beautifully crafted UI using Bootstrap 5 that works on any device.
+* **🔗 Seamless Navigation:** SPA experience powered by React Router.
+* **👤 Interactive UI:** Dynamic feeds, profile pages, and modern post layouts.
+
+---
+
+## 🛠️ Installation
+
+1. **Clone the project**
+   ```bash
+   git clone [https://github.com/cherryyob/Social-Meadia.git](https://github.com/cherryyob/Social-Meadia.git)
